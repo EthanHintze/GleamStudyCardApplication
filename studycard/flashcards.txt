@@ -1,0 +1,3 @@
+DECK:Blinkys Deck
+CARD:How many legs does a cat have|Cats have 4 legs|0
+CARD:How many kittens did my cat have|She had 3|0
